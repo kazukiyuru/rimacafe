@@ -774,6 +774,26 @@ margin: 50px;
     color: #333;
 }
 
+/* ===== エンソフィックレイキ ===== */
+.reiki-box {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 14px 16px;
+    margin: 20px auto 0 auto;
+    max-width: 480px;
+    width: 82%;
+    text-align: center;
+    line-height: 1.8;
+    color: #333;
+}
+
+.reiki-box .reiki-set {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(139, 111, 71, 0.2);
+}
+
 /* ===== 体験版・価格カラー ===== */
 .price-color {
     color: rgb(139, 111, 71);
