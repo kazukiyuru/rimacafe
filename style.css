@@ -788,6 +788,14 @@ margin: 50px;
     color: #333;
 }
 
+/* メニュー名と時間・価格は DNAアクティベーションの表示に揃える */
+.reiki-box strong {
+    display: block;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.reiki-box .reiki-trial,
 .reiki-box .reiki-set {
     margin-top: 10px;
     padding-top: 10px;
