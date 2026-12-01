@@ -397,6 +397,11 @@ section {
     max-width: 600px;
 }
 
+/* 画像がない紹介文は、PC幅でも中央揃えにする */
+.farmer-content .farmer-text:only-child {
+    text-align: center;
+}
+
 .farmer-text h3 {
     color: rgb(139, 111, 71);
     margin-bottom: 15px;
