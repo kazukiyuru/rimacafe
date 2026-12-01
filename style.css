@@ -439,6 +439,35 @@ section {
     margin-bottom: 20px !important;
 }
 
+/* ===== 出店会場カード ===== */
+.venue-box {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 16px;
+    margin: 0 auto 20px auto;
+    max-width: 480px;
+    width: 82%;
+    box-sizing: border-box;
+    text-align: center;
+    line-height: 1.8;
+    color: #333;
+}
+
+.venue-box h3 {
+    color: rgb(139, 111, 71);
+    margin-bottom: 5px;
+}
+
+.venue-box p {
+    margin-bottom: 10px;
+}
+
+/* 生米パンプレート（写真なしのFoodカード） */
+.carry .bread-plate {
+    width: 300px;
+}
+
 h2 {
     color: rgb(139, 111, 71);
     margin: 20px;
